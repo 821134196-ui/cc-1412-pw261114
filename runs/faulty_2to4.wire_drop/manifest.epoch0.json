@@ -1,0 +1,164 @@
+{
+  "entries": [
+    {
+      "checksum": "b1aa96e44b02ee97",
+      "epoch": 0,
+      "nbytes": 1600000,
+      "owner": 0,
+      "param": "w0.0",
+      "shape": [
+        200000
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "677e06a422a1daae",
+      "epoch": 0,
+      "nbytes": 1600000,
+      "owner": 1,
+      "param": "w0.1",
+      "shape": [
+        200000
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "00a04067960e4c6b",
+      "epoch": 0,
+      "nbytes": 1600000,
+      "owner": 0,
+      "param": "w0.2",
+      "shape": [
+        200000
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "a0dd04b06f25b9f7",
+      "epoch": 0,
+      "nbytes": 1600000,
+      "owner": 1,
+      "param": "w0.3",
+      "shape": [
+        200000
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "a2e1a2a428db4217",
+      "epoch": 0,
+      "nbytes": 1600000,
+      "owner": 0,
+      "param": "w0.4",
+      "shape": [
+        200000
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "1012d6d3737710ab",
+      "epoch": 0,
+      "nbytes": 1600000,
+      "owner": 1,
+      "param": "w0.5",
+      "shape": [
+        200000
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "658abdcceac82924",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 0,
+      "param": "b0",
+      "shape": [
+        6
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "b6a2887636ad43ad",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 1,
+      "param": "w1.0",
+      "shape": [
+        6
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "eeaf9b50da945013",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 0,
+      "param": "w1.1",
+      "shape": [
+        6
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "c415099bf1adf470",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 1,
+      "param": "w1.2",
+      "shape": [
+        6
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "b4aa004f59eadcb9",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 0,
+      "param": "w1.3",
+      "shape": [
+        6
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "8b3ad865d31fe94e",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 1,
+      "param": "w1.4",
+      "shape": [
+        6
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "e757f59dc673955d",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 0,
+      "param": "w1.5",
+      "shape": [
+        6
+      ],
+      "step": 4
+    },
+    {
+      "checksum": "176414c867af419d",
+      "epoch": 0,
+      "nbytes": 48,
+      "owner": 1,
+      "param": "b1",
+      "shape": [
+        6
+      ],
+      "step": 4
+    }
+  ],
+  "epoch": 0,
+  "ranks": [
+    0,
+    1
+  ],
+  "strategy": "p2p"
+}

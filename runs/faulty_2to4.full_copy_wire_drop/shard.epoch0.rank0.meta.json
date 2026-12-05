@@ -1,0 +1,65 @@
+{
+  "b0": {
+    "checksum": "658abdcceac82924",
+    "epoch": 0,
+    "owner": 0,
+    "shape": [
+      6
+    ],
+    "step": 4
+  },
+  "w0.0": {
+    "checksum": "b1aa96e44b02ee97",
+    "epoch": 0,
+    "owner": 0,
+    "shape": [
+      200000
+    ],
+    "step": 4
+  },
+  "w0.2": {
+    "checksum": "00a04067960e4c6b",
+    "epoch": 0,
+    "owner": 0,
+    "shape": [
+      200000
+    ],
+    "step": 4
+  },
+  "w0.4": {
+    "checksum": "a2e1a2a428db4217",
+    "epoch": 0,
+    "owner": 0,
+    "shape": [
+      200000
+    ],
+    "step": 4
+  },
+  "w1.1": {
+    "checksum": "eeaf9b50da945013",
+    "epoch": 0,
+    "owner": 0,
+    "shape": [
+      6
+    ],
+    "step": 4
+  },
+  "w1.3": {
+    "checksum": "b4aa004f59eadcb9",
+    "epoch": 0,
+    "owner": 0,
+    "shape": [
+      6
+    ],
+    "step": 4
+  },
+  "w1.5": {
+    "checksum": "e757f59dc673955d",
+    "epoch": 0,
+    "owner": 0,
+    "shape": [
+      6
+    ],
+    "step": 4
+  }
+}

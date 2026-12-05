@@ -1,0 +1,65 @@
+{
+  "b0": {
+    "checksum": "fda562bc0568fe1e",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      6
+    ],
+    "step": 6
+  },
+  "w0.0": {
+    "checksum": "1f7fc127190e6506",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      200000
+    ],
+    "step": 6
+  },
+  "w0.2": {
+    "checksum": "22edeb6067d0d45c",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      200000
+    ],
+    "step": 6
+  },
+  "w0.4": {
+    "checksum": "b069bb1104a544b5",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      200000
+    ],
+    "step": 6
+  },
+  "w1.1": {
+    "checksum": "265d1b66ec3aeea8",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      6
+    ],
+    "step": 6
+  },
+  "w1.3": {
+    "checksum": "461613436cfee408",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      6
+    ],
+    "step": 6
+  },
+  "w1.5": {
+    "checksum": "bf3aa4faef78fc1d",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      6
+    ],
+    "step": 6
+  }
+}

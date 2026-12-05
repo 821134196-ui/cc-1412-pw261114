@@ -1,0 +1,38 @@
+{
+  "b1": {
+    "checksum": "b6fe6feeef47c673",
+    "epoch": 0,
+    "owner": 1,
+    "shape": [
+      6
+    ],
+    "step": 3
+  },
+  "w0.1": {
+    "checksum": "63c7f351b1eb17e9",
+    "epoch": 0,
+    "owner": 1,
+    "shape": [
+      200000
+    ],
+    "step": 3
+  },
+  "w0.5": {
+    "checksum": "d51e7c21e469c406",
+    "epoch": 0,
+    "owner": 1,
+    "shape": [
+      200000
+    ],
+    "step": 3
+  },
+  "w1.2": {
+    "checksum": "0d823353076e16df",
+    "epoch": 0,
+    "owner": 1,
+    "shape": [
+      6
+    ],
+    "step": 3
+  }
+}

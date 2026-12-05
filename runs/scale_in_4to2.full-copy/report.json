@@ -1,0 +1,474 @@
+{
+  "checkpoint_dir": "/workspace/runs/scale_in_4to2.full-copy",
+  "correctness": {
+    "cursor": {
+      "consumed_count": 88,
+      "expected_count": 88,
+      "expected_global_step": 8,
+      "global_step": 8,
+      "ok": true,
+      "per_epoch": [
+        {
+          "consumed": 48,
+          "duplicates": [],
+          "epoch": 0,
+          "expected": 48,
+          "gaps": [],
+          "ok": true
+        },
+        {
+          "consumed": 24,
+          "duplicates": [],
+          "epoch": 1,
+          "expected": 24,
+          "gaps": [],
+          "ok": true
+        },
+        {
+          "consumed": 16,
+          "duplicates": [],
+          "epoch": 2,
+          "expected": 16,
+          "gaps": [],
+          "ok": true
+        }
+      ]
+    },
+    "exclusive_ownership": {
+      "ok": true,
+      "problems": []
+    },
+    "manifests": {
+      "epochs": [
+        {
+          "checkpoint_mismatch": [],
+          "epoch": 0,
+          "n_entries": 14,
+          "owners": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ranks": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "total_state_nbytes": 9600384
+        },
+        {
+          "checkpoint_mismatch": [],
+          "epoch": 1,
+          "n_entries": 14,
+          "owners": [
+            4,
+            5
+          ],
+          "ranks": [
+            4,
+            5
+          ],
+          "total_state_nbytes": 9600384
+        },
+        {
+          "checkpoint_mismatch": [],
+          "epoch": 2,
+          "n_entries": 14,
+          "owners": [
+            6,
+            7
+          ],
+          "ranks": [
+            6,
+            7
+          ],
+          "total_state_nbytes": 9600384
+        }
+      ],
+      "invariant_problems": [],
+      "ok": true
+    },
+    "overlap": {
+      "ledger_interleaving": [],
+      "ok": false,
+      "step_records_with_interleaving": []
+    },
+    "update_numbers": {
+      "bad": [],
+      "expected_step": 8,
+      "ok": true
+    },
+    "weights_vs_single_process": {
+      "bit_exact": true,
+      "max_abs_diff": 0.0,
+      "mismatched": []
+    }
+  },
+  "description": "shrink 4 -> 2 ranks then 2 -> 2 with fresh rank ids",
+  "events": [],
+  "failure": null,
+  "handoffs": [
+    {
+      "crashed": [],
+      "dropped_msgs": 0,
+      "epoch": 1,
+      "new_ranks": [
+        4,
+        5
+      ],
+      "old_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "overlap_proof": {},
+      "recovered_from_ckpt": 0,
+      "retries": 12,
+      "stale_rejected": 0,
+      "strategy": "full-copy"
+    },
+    {
+      "crashed": [],
+      "dropped_msgs": 0,
+      "epoch": 2,
+      "new_ranks": [
+        6,
+        7
+      ],
+      "old_ranks": [
+        4,
+        5
+      ],
+      "overlap_proof": {},
+      "recovered_from_ckpt": 0,
+      "retries": 0,
+      "stale_rejected": 0,
+      "strategy": "full-copy"
+    }
+  ],
+  "memory": {
+    "handoff_window": {
+      "max_handoff_peak_bytes": 19209728,
+      "max_handoff_peak_label": "rx-buffer:shard",
+      "max_handoff_peak_rank": 6,
+      "per_rank": {
+        "0": {
+          "handoff_peak": 0,
+          "handoff_peak_label": ""
+        },
+        "1": {
+          "handoff_peak": 0,
+          "handoff_peak_label": ""
+        },
+        "2": {
+          "handoff_peak": 11202880,
+          "handoff_peak_label": "rx-buffer:shard_req"
+        },
+        "3": {
+          "handoff_peak": 11202880,
+          "handoff_peak_label": "rx-buffer:shard_req"
+        },
+        "4": {
+          "handoff_peak": 16000832,
+          "handoff_peak_label": "rx-buffer:shard"
+        },
+        "5": {
+          "handoff_peak": 17605184,
+          "handoff_peak_label": "rx-buffer:shard"
+        },
+        "6": {
+          "handoff_peak": 19209728,
+          "handoff_peak_label": "rx-buffer:shard"
+        },
+        "7": {
+          "handoff_peak": 17603792,
+          "handoff_peak_label": "rx-buffer:shard"
+        }
+      }
+    },
+    "ledger": {
+      "end_bytes_total": 105605568,
+      "max_peak_bytes": 43205792,
+      "max_peak_label": "rx-buffer:weights_install",
+      "max_peak_rank": 4,
+      "per_rank": {
+        "0": {
+          "end": 12800608,
+          "peak": 41605600,
+          "peak_label": "rx-buffer:weights_install"
+        },
+        "1": {
+          "end": 12800608,
+          "peak": 41605600,
+          "peak_label": "rx-buffer:weights_install"
+        },
+        "2": {
+          "end": 11200576,
+          "peak": 40005568,
+          "peak_label": "rx-buffer:weights_install"
+        },
+        "3": {
+          "end": 11200576,
+          "peak": 40005568,
+          "peak_label": "rx-buffer:weights_install"
+        },
+        "4": {
+          "end": 14400800,
+          "peak": 43205792,
+          "peak_label": "rx-buffer:weights_install"
+        },
+        "5": {
+          "end": 14400800,
+          "peak": 43205792,
+          "peak_label": "rx-buffer:weights_install"
+        },
+        "6": {
+          "end": 14400800,
+          "peak": 43205792,
+          "peak_label": "rx-buffer:weights_install"
+        },
+        "7": {
+          "end": 14400800,
+          "peak": 43205792,
+          "peak_label": "rx-buffer:weights_install"
+        }
+      },
+      "sum_peak_bytes": 336045504
+    },
+    "shard_bytes": {
+      "max_per_rank_bytes": 9600384,
+      "max_rank": 4,
+      "per_rank_bytes": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 9600384,
+        "5": 9600384,
+        "6": 9600384,
+        "7": 9600384
+      },
+      "total_bytes": 38401536
+    },
+    "unit": "bytes"
+  },
+  "overlap_expected": false,
+  "scenario": "scale_in_4to2",
+  "steps": [
+    {
+      "epoch": 0,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "loss": 0.7032966959832387,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 0,
+      "world": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "epoch": 0,
+      "indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "loss": 0.6996024269324836,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 1,
+      "world": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "epoch": 0,
+      "indices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "loss": 0.6774925223626979,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 2,
+      "world": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "epoch": 1,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "loss": 0.6940140761923539,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 3,
+      "world": [
+        4,
+        5
+      ]
+    },
+    {
+      "epoch": 1,
+      "indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "loss": 0.6711043831925125,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 4,
+      "world": [
+        4,
+        5
+      ]
+    },
+    {
+      "epoch": 1,
+      "indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "loss": 0.6911791322798324,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 5,
+      "world": [
+        4,
+        5
+      ]
+    },
+    {
+      "epoch": 2,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "loss": 0.673717518074026,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 6,
+      "world": [
+        6,
+        7
+      ]
+    },
+    {
+      "epoch": 2,
+      "indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "loss": 0.6506432084128565,
+      "shard_commits_after_batch": [],
+      "shard_commits_before_batch": [],
+      "step": 7,
+      "world": [
+        6,
+        7
+      ]
+    }
+  ],
+  "strategy": "full-copy",
+  "transport": {
+    "dead_dst": 0,
+    "delivered": 262,
+    "delivered_bytes": 791056832,
+    "dropped": 0,
+    "dropped_bytes": 0,
+    "inflight_current_bytes": 0,
+    "inflight_peak_bytes": 38424064,
+    "purged_on_crash": 0,
+    "sent": 262,
+    "sent_bytes": 791056832,
+    "stale_rejected": 0
+  }
+}

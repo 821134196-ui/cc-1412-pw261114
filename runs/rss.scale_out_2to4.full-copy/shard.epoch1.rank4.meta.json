@@ -1,0 +1,29 @@
+{
+  "b0": {
+    "checksum": "0239710171c021bf",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      6
+    ],
+    "step": 8
+  },
+  "w0.2": {
+    "checksum": "5ec70f235f5f91ea",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      200000
+    ],
+    "step": 8
+  },
+  "w1.3": {
+    "checksum": "e86e101d14d9cb2b",
+    "epoch": 1,
+    "owner": 4,
+    "shape": [
+      6
+    ],
+    "step": 8
+  }
+}
